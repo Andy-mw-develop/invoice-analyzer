@@ -45,7 +45,7 @@ class Document(Base):
     user_id: Mapped[uuid.UUID] = mapped_column(
         UUID(as_uuid=True), ForeignKey("users.id", ondelete="CASCADE"), index=True
     )
-    owner: Mapped[User] = relationship(lazy="joined")
+    owner: Mapped[User] = relationship(foreign_keys=[user_id], lazy="joined")
     filename: Mapped[str] = mapped_column(String(255))
     content_type: Mapped[str] = mapped_column(String(100))
     size_bytes: Mapped[int]
@@ -57,7 +57,16 @@ class Document(Base):
     error_message: Mapped[str | None] = mapped_column(Text)
 
     raw_text: Mapped[str | None] = mapped_column(Text)
+    # Informe de los motores (qué propuso cada uno, tiempos, validaciones). No se edita nunca.
     extracted: Mapped[dict | None] = mapped_column(JSONB)
+    # Campos actuales de la factura: los propuestos y, tras la revisión, los confirmados.
+    # Comparar `data` revisado con `extracted` da la precisión real del sistema.
+    data: Mapped[dict | None] = mapped_column(JSONB)
+    reviewed_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    reviewed_by_id: Mapped[uuid.UUID | None] = mapped_column(
+        UUID(as_uuid=True), ForeignKey("users.id", ondelete="SET NULL", name="documents_reviewed_by_id_fkey")
+    )
+    reviewed_by: Mapped[User | None] = relationship(foreign_keys=[reviewed_by_id], lazy="joined")
 
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
     updated_at: Mapped[datetime] = mapped_column(

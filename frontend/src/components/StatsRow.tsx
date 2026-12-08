@@ -1,18 +1,13 @@
-import { CircleAlert, CircleCheck, Files, LoaderCircle } from 'lucide-react'
-import type { Doc } from '../api'
+import { CircleCheck, Files, LoaderCircle, ScanEye } from 'lucide-react'
+import { stageOf, type Doc, type Stage } from '../api'
 
 export function StatsRow({ docs, loading }: { docs: Doc[]; loading: boolean }) {
-  const count = (pred: (d: Doc) => boolean) => docs.filter(pred).length
+  const count = (...stages: Stage[]) => docs.filter((d) => stages.includes(stageOf(d))).length
   const stats = [
-    { label: 'Documentos', value: docs.length, Icon: Files, tone: 'text-indigo-600 bg-indigo-50' },
-    { label: 'Completados', value: count((d) => d.status === 'completed'), Icon: CircleCheck, tone: 'text-emerald-600 bg-emerald-50' },
-    {
-      label: 'En curso',
-      value: count((d) => d.status === 'pending' || d.status === 'processing'),
-      Icon: LoaderCircle,
-      tone: 'text-amber-600 bg-amber-50',
-    },
-    { label: 'Con error', value: count((d) => d.status === 'error'), Icon: CircleAlert, tone: 'text-rose-600 bg-rose-50' },
+    { label: 'Documentos', value: docs.length, Icon: Files, tone: 'text-slate-600 bg-slate-100' },
+    { label: 'Por revisar', value: count('to_review'), Icon: ScanEye, tone: 'text-indigo-600 bg-indigo-50' },
+    { label: 'Revisados', value: count('reviewed'), Icon: CircleCheck, tone: 'text-emerald-600 bg-emerald-50' },
+    { label: 'En curso', value: count('pending', 'processing'), Icon: LoaderCircle, tone: 'text-amber-600 bg-amber-50' },
   ]
 
   return (

@@ -1,13 +1,13 @@
-import { Check, Copy, ExternalLink, FileSearch, ScanText, Trash2 } from 'lucide-react'
+import { ArrowRight, Bot, Check, CircleAlert, Copy, ExternalLink, FileSearch, ScanEye, ScanText, Trash2 } from 'lucide-react'
 import { useState, type FormEvent } from 'react'
-import { api, ApiError, type Doc, type Status } from '../api'
-import { formatBytes, formatDateTime } from '../lib/format'
+import { api, ApiError, stageOf, type Doc, type Status } from '../api'
+import { formatBytes, formatDate, formatDateTime, formatMoney } from '../lib/format'
 import { FileIcon } from './FileIcon'
 import { Avatar } from './Header'
 import { FormError, Modal, ModalActions } from './Modal'
 import { StatusBadge } from './StatusBadge'
 
-type Tab = 'preview' | 'text'
+type Tab = 'data' | 'preview' | 'text'
 
 interface Props {
   doc: Doc | undefined
@@ -35,7 +35,7 @@ export function DocumentDetail({ doc, showOwner, onDelete }: Props) {
 }
 
 function Detail({ doc, showOwner, onDelete }: Props & { doc: Doc }) {
-  const [tab, setTab] = useState<Tab>('preview')
+  const [tab, setTab] = useState<Tab>('data')
   const [confirmDelete, setConfirmDelete] = useState(false)
   const isPdf = doc.content_type === 'application/pdf'
 
@@ -46,7 +46,7 @@ function Detail({ doc, showOwner, onDelete }: Props & { doc: Doc }) {
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-2">
             <h2 className="truncate font-semibold tracking-tight">{doc.filename}</h2>
-            <StatusBadge status={doc.status} />
+            <StatusBadge doc={doc} />
           </div>
           <p className="mt-1 text-xs text-slate-500">
             {isPdf ? 'PDF' : 'Imagen'} · {formatBytes(doc.size_bytes)} · Subido el {formatDateTime(doc.created_at)}
@@ -96,8 +96,9 @@ function Detail({ doc, showOwner, onDelete }: Props & { doc: Doc }) {
       <div className="flex gap-1 border-b px-5 pt-3" role="tablist">
         {(
           [
+            ['data', 'Datos'],
             ['preview', 'Vista previa'],
-            ['text', 'Texto extraído'],
+            ['text', 'Texto'],
           ] as const
         ).map(([id, label]) => (
           <button
@@ -115,7 +116,7 @@ function Detail({ doc, showOwner, onDelete }: Props & { doc: Doc }) {
       </div>
 
       <div className="min-h-80 flex-1 overflow-hidden bg-slate-50/60">
-        {tab === 'preview' ? <Preview doc={doc} /> : <ExtractedText doc={doc} />}
+        {tab === 'data' ? <DataSummary doc={doc} /> : tab === 'preview' ? <Preview doc={doc} /> : <ExtractedText doc={doc} />}
       </div>
     </article>
   )
@@ -184,6 +185,78 @@ function Timeline({ status }: { status: Status }) {
         )
       })}
     </ol>
+  )
+}
+
+const SUMMARY: { key: keyof NonNullable<Doc['data']>; label: string; money?: boolean; date?: boolean }[] = [
+  { key: 'vendor_name', label: 'Proveedor' },
+  { key: 'vendor_tax_id', label: 'NIF / CIF / NIT' },
+  { key: 'invoice_number', label: 'Nº de factura' },
+  { key: 'invoice_date', label: 'Fecha', date: true },
+  { key: 'subtotal', label: 'Base imponible', money: true },
+  { key: 'tax_amount', label: 'Impuestos', money: true },
+]
+
+function DataSummary({ doc }: { doc: Doc }) {
+  const stage = stageOf(doc)
+  if (stage === 'pending' || stage === 'processing' || stage === 'error') {
+    return (
+      <div className="flex h-full min-h-80 flex-col items-center justify-center p-8 text-center">
+        {stage === 'error' ? <CircleAlert className="h-8 w-8 text-rose-300" /> : <ScanText className="h-8 w-8 animate-pulse text-slate-300" />}
+        <p className="mt-3 text-sm font-medium text-slate-700">{stage === 'error' ? 'No se pudo leer' : 'Leyendo la factura…'}</p>
+        <p className="mt-1 max-w-xs text-sm text-slate-500">
+          {stage === 'error' ? 'Ábrelo en revisión para reintentarlo.' : 'Los datos aparecerán aquí en cuanto termine.'}
+        </p>
+      </div>
+    )
+  }
+
+  const data = doc.data ?? {}
+  const engine = doc.extracted?.engine
+  const reviewed = stage === 'reviewed'
+
+  return (
+    <div className="flex h-full flex-col overflow-auto p-5">
+      <div className="mb-4 flex items-center justify-between gap-3 rounded-xl bg-white p-4 ring-1 ring-slate-200">
+        <div>
+          <p className="text-xs font-medium text-slate-500">Total</p>
+          <p className="text-2xl font-semibold tracking-tight tabular-nums">{formatMoney(data.total, data.currency)}</p>
+        </div>
+        {engine && !reviewed && (
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-600">
+            {engine === 'vision' ? <Bot className="h-3.5 w-3.5 text-violet-500" /> : <ScanText className="h-3.5 w-3.5 text-sky-500" />}
+            {engine === 'vision' ? 'Leído con IA' : 'Leído con OCR'}
+          </span>
+        )}
+        {reviewed && doc.reviewed_by && (
+          <span className="text-right text-xs text-slate-500">
+            Revisado por <span className="font-medium text-slate-700">{doc.reviewed_by.full_name}</span>
+          </span>
+        )}
+      </div>
+
+      <dl className="grid grid-cols-2 gap-x-4 gap-y-3 text-sm">
+        {SUMMARY.map(({ key, label, money, date }) => {
+          const v = data[key]
+          return (
+            <div key={key} className={key === 'vendor_name' ? 'col-span-2' : ''}>
+              <dt className="text-xs text-slate-500">{label}</dt>
+              <dd className={`truncate font-medium ${v == null ? 'text-slate-300' : ''} ${money ? 'tabular-nums' : ''}`}>
+                {money ? formatMoney(v as number | null, data.currency) : date ? formatDate(v as string | null) : (v ?? '—')}
+              </dd>
+            </div>
+          )
+        })}
+      </dl>
+
+      <a href={`#/revisar/${doc.id}`} className="mt-auto pt-5">
+        <span className={`w-full ${reviewed ? 'btn-secondary' : 'btn-primary'}`}>
+          {reviewed ? <FileSearch className="h-4 w-4" /> : <ScanEye className="h-4 w-4" />}
+          {reviewed ? 'Ver o corregir la revisión' : 'Revisar y confirmar'}
+          <ArrowRight className="h-4 w-4" />
+        </span>
+      </a>
+    </div>
   )
 }
 

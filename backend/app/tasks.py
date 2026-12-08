@@ -1,6 +1,5 @@
 import uuid
 
-import pymupdf
 from botocore.exceptions import EndpointConnectionError
 from sqlalchemy.orm import Session
 from sqlalchemy.orm.exc import ObjectDeletedError, StaleDataError
@@ -8,13 +7,9 @@ from sqlalchemy.orm.exc import ObjectDeletedError, StaleDataError
 from app.celery_app import celery
 from app.db import SessionLocal
 from app.events import publish_document
+from app.extraction import pipeline
 from app.models import Document, DocumentStatus
 from app.storage import get_object
-
-
-def extract_pdf_text(data: bytes) -> str:
-    with pymupdf.open(stream=data, filetype="pdf") as pdf:
-        return "\n".join(page.get_text() for page in pdf)
 
 
 def _save(session: Session, doc: Document) -> None:
@@ -46,12 +41,11 @@ def _process(document_id: str) -> None:
         _save(session, doc)
 
         try:
-            data = get_object(doc.storage_key)
-            if doc.content_type == "application/pdf":
-                doc.raw_text = extract_pdf_text(data)
-            else:
-                # Fase 3: OCR / modelo de visión para imágenes
-                doc.raw_text = None
+            result = pipeline.run(get_object(doc.storage_key), doc.content_type)
+            doc.raw_text = result.raw_text
+            doc.extracted = result.report
+            doc.data = result.fields.model_dump(mode="json")
+            doc.reviewed_at = doc.reviewed_by_id = None
             doc.status = DocumentStatus.completed
             doc.error_message = None
         except (EndpointConnectionError, ConnectionError):

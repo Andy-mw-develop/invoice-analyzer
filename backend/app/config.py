@@ -19,5 +19,10 @@ class Settings(BaseSettings):
     jwt_expire_minutes: int = 60 * 24
     cookie_secure: bool = False  # True detrás de HTTPS
 
+    # Modelo de visión local (Ollama). Vacío = desactivado: solo OCR + reglas.
+    ollama_url: str = "http://localhost:11434"
+    vision_model: str = ""
+    vision_timeout_seconds: float = 120
+
 
 settings = Settings()

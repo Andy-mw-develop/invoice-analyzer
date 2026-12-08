@@ -1,0 +1,2434 @@
+[
+  {
+    "file": "colombia-1-scan.jpg",
+    "kind": "scan",
+    "template": "colombia",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "ELECTRICIDAD HERRÁN S.A.S.",
+          "vendor_tax_id": "900.671.779-0",
+          "invoice_number": "FE-5752",
+          "invoice_date": "2026-06-12",
+          "subtotal": 995700.0,
+          "tax_amount": 189183.0,
+          "total": 1184883.0,
+          "currency": "COP"
+        },
+        "ms": 409,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "ELECTRICIDAD HERRÁN S.A.S.",
+          "vendor_tax_id": "900.671.779-0",
+          "invoice_number": "FE-5752",
+          "invoice_date": "2026-06-12",
+          "subtotal": 995700.0,
+          "tax_amount": 189183.0,
+          "total": 1184883.0,
+          "currency": "COP"
+        },
+        "ms": 2772,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "ELECTRICIDAD HERRÁN S.A.S.",
+          "vendor_tax_id": "900.671.779-0",
+          "invoice_number": "FE-5752",
+          "invoice_date": "2026-06-12",
+          "subtotal": 995700.0,
+          "tax_amount": 189183.0,
+          "total": 1184883.0,
+          "currency": "COP"
+        },
+        "ms": 3181,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "colombia-1.pdf",
+    "kind": "pdf",
+    "template": "colombia",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "ELECTRICIDAD HERRÁN S.A.S.",
+          "vendor_tax_id": "900.671.779-0",
+          "invoice_number": "FE-5752",
+          "invoice_date": "2026-06-12",
+          "subtotal": 995700.0,
+          "tax_amount": 189183.0,
+          "total": 1184883.0,
+          "currency": "COP"
+        },
+        "ms": 5,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "ELECTRICIDAD HERRÁN S.A.S.",
+          "vendor_tax_id": "900.671.779-0",
+          "invoice_number": "FE-5752",
+          "invoice_date": "2026-06-12",
+          "subtotal": 995700.0,
+          "tax_amount": 189183.0,
+          "total": 1184883.0,
+          "currency": "COP"
+        },
+        "ms": 2500,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "ELECTRICIDAD HERRÁN S.A.S.",
+          "vendor_tax_id": "900.671.779-0",
+          "invoice_number": "FE-5752",
+          "invoice_date": "2026-06-12",
+          "subtotal": 995700.0,
+          "tax_amount": 189183.0,
+          "total": 1184883.0,
+          "currency": "COP"
+        },
+        "ms": 2505,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "colombia-2-scan.jpg",
+    "kind": "scan",
+    "template": "colombia",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "ELECTRICIDAD ARBOLEDA S.A.S.",
+          "vendor_tax_id": "900.257.705-8",
+          "invoice_number": "FE-4391",
+          "invoice_date": "2026-08-11",
+          "subtotal": 433900.0,
+          "tax_amount": 82441.0,
+          "total": 516341.0,
+          "currency": "COP"
+        },
+        "ms": 503,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "ELECTRICIDAD ARBOLEDA S.A.S.",
+          "vendor_tax_id": "900.257.705-8",
+          "invoice_number": "FE-4391",
+          "invoice_date": "2026-08-11",
+          "subtotal": 433900.0,
+          "tax_amount": 82441.0,
+          "total": 516341.0,
+          "currency": "COP"
+        },
+        "ms": 2182,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "ELECTRICIDAD ARBOLEDA S.A.S.",
+          "vendor_tax_id": "900.257.705-8",
+          "invoice_number": "FE-4391",
+          "invoice_date": "2026-08-11",
+          "subtotal": 433900.0,
+          "tax_amount": 82441.0,
+          "total": 516341.0,
+          "currency": "COP"
+        },
+        "ms": 2685,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "colombia-2.pdf",
+    "kind": "pdf",
+    "template": "colombia",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "ELECTRICIDAD ARBOLEDA S.A.S.",
+          "vendor_tax_id": "900.257.705-8",
+          "invoice_number": "FE-4391",
+          "invoice_date": "2026-08-11",
+          "subtotal": 433900.0,
+          "tax_amount": 82441.0,
+          "total": 516341.0,
+          "currency": "COP"
+        },
+        "ms": 2,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "ELECTRICIDAD ARBOLEDA S.A.S.",
+          "vendor_tax_id": "900.257.705-8",
+          "invoice_number": "FE-4391",
+          "invoice_date": "2026-08-11",
+          "subtotal": 433900.0,
+          "tax_amount": 82441.0,
+          "total": 516341.0,
+          "currency": "COP"
+        },
+        "ms": 2369,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "ELECTRICIDAD ARBOLEDA S.A.S.",
+          "vendor_tax_id": "900.257.705-8",
+          "invoice_number": "FE-4391",
+          "invoice_date": "2026-08-11",
+          "subtotal": 433900.0,
+          "tax_amount": 82441.0,
+          "total": 516341.0,
+          "currency": "COP"
+        },
+        "ms": 2371,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "colombia-3-scan.jpg",
+    "kind": "scan",
+    "template": "colombia",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "SUMINISTROS CASTELLAR S.A.S.",
+          "vendor_tax_id": "900.198.546-2",
+          "invoice_number": "FE-2737",
+          "invoice_date": "2026-01-31",
+          "subtotal": 640600.0,
+          "tax_amount": 121714.0,
+          "total": 762314.0,
+          "currency": "COP"
+        },
+        "ms": 373,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "SUMINISTROS CASTELLAR S.A.S.",
+          "vendor_tax_id": "900.198.546-2",
+          "invoice_number": "FE-2737",
+          "invoice_date": "2026-01-31",
+          "subtotal": 640600.0,
+          "tax_amount": 121714.0,
+          "total": 762314.0,
+          "currency": "COP"
+        },
+        "ms": 2454,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "SUMINISTROS CASTELLAR S.A.S.",
+          "vendor_tax_id": "900.198.546-2",
+          "invoice_number": "FE-2737",
+          "invoice_date": "2026-01-31",
+          "subtotal": 640600.0,
+          "tax_amount": 121714.0,
+          "total": 762314.0,
+          "currency": "COP"
+        },
+        "ms": 2827,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "colombia-3.pdf",
+    "kind": "pdf",
+    "template": "colombia",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "SUMINISTROS CASTELLAR S.A.S.",
+          "vendor_tax_id": "900.198.546-2",
+          "invoice_number": "FE-2737",
+          "invoice_date": "2026-01-31",
+          "subtotal": 640600.0,
+          "tax_amount": 121714.0,
+          "total": 762314.0,
+          "currency": "COP"
+        },
+        "ms": 2,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "SUMINISTROS CASTELLAR S.A.S.",
+          "vendor_tax_id": "900.198.546-2",
+          "invoice_number": "FE-2737",
+          "invoice_date": "2026-01-31",
+          "subtotal": 640600.0,
+          "tax_amount": 121714.0,
+          "total": 762314.0,
+          "currency": "COP"
+        },
+        "ms": 2512,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "SUMINISTROS CASTELLAR S.A.S.",
+          "vendor_tax_id": "900.198.546-2",
+          "invoice_number": "FE-2737",
+          "invoice_date": "2026-01-31",
+          "subtotal": 640600.0,
+          "tax_amount": 121714.0,
+          "total": 762314.0,
+          "currency": "COP"
+        },
+        "ms": 2514,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "colombia-4-scan.jpg",
+    "kind": "scan",
+    "template": "colombia",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "CAFETERÍA ARBOLEDA S.A.S.",
+          "vendor_tax_id": "900.464.525-6",
+          "invoice_number": "FE-7179",
+          "invoice_date": "2026-05-03",
+          "subtotal": 763600.0,
+          "tax_amount": 145084.0,
+          "total": 908684.0,
+          "currency": "COP"
+        },
+        "ms": 412,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "CAFETERÍA ARBOLEDA S.A.S.",
+          "vendor_tax_id": "900.464.525-6",
+          "invoice_number": "FE-7179",
+          "invoice_date": "2026-05-03",
+          "subtotal": 763600.0,
+          "tax_amount": 145084.0,
+          "total": 908684.0,
+          "currency": "COP"
+        },
+        "ms": 2434,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "CAFETERÍA ARBOLEDA S.A.S.",
+          "vendor_tax_id": "900.464.525-6",
+          "invoice_number": "FE-7179",
+          "invoice_date": "2026-05-03",
+          "subtotal": 763600.0,
+          "tax_amount": 145084.0,
+          "total": 908684.0,
+          "currency": "COP"
+        },
+        "ms": 2846,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "colombia-4.pdf",
+    "kind": "pdf",
+    "template": "colombia",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "CAFETERÍA ARBOLEDA S.A.S.",
+          "vendor_tax_id": "900.464.525-6",
+          "invoice_number": "FE-7179",
+          "invoice_date": "2026-05-03",
+          "subtotal": 763600.0,
+          "tax_amount": 145084.0,
+          "total": 908684.0,
+          "currency": "COP"
+        },
+        "ms": 2,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "CAFETERÍA ARBOLEDA S.A.S.",
+          "vendor_tax_id": "900.464.525-6",
+          "invoice_number": "FE-7179",
+          "invoice_date": "2026-05-03",
+          "subtotal": 763600.0,
+          "tax_amount": 145084.0,
+          "total": 908684.0,
+          "currency": "COP"
+        },
+        "ms": 2340,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "CAFETERÍA ARBOLEDA S.A.S.",
+          "vendor_tax_id": "900.464.525-6",
+          "invoice_number": "FE-7179",
+          "invoice_date": "2026-05-03",
+          "subtotal": 763600.0,
+          "tax_amount": 145084.0,
+          "total": 908684.0,
+          "currency": "COP"
+        },
+        "ms": 2342,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "spain-1-scan.jpg",
+    "kind": "scan",
+    "template": "spain",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "Suministros Nortesur S.L.",
+          "vendor_tax_id": "A90668968",
+          "invoice_number": "F-2026/0637",
+          "invoice_date": "2026-10-12",
+          "subtotal": 439.37,
+          "tax_amount": 92.27,
+          "total": 531.64,
+          "currency": "EUR"
+        },
+        "ms": 358,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "Suministros Nortesur S.L.",
+          "vendor_tax_id": "A90668968",
+          "invoice_number": "F-2026/0637",
+          "invoice_date": "2026-10-12",
+          "subtotal": 439.37,
+          "tax_amount": 92.27,
+          "total": 531.64,
+          "currency": "EUR"
+        },
+        "ms": 2320,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "Suministros Nortesur S.L.",
+          "vendor_tax_id": "A90668968",
+          "invoice_number": "F-2026/0637",
+          "invoice_date": "2026-10-12",
+          "subtotal": 439.37,
+          "tax_amount": 92.27,
+          "total": 531.64,
+          "currency": "EUR"
+        },
+        "ms": 2678,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "spain-1.pdf",
+    "kind": "pdf",
+    "template": "spain",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "Suministros Nortesur S.L.",
+          "vendor_tax_id": "A90668968",
+          "invoice_number": "F-2026/0637",
+          "invoice_date": "2026-10-12",
+          "subtotal": 439.37,
+          "tax_amount": 92.27,
+          "total": 531.64,
+          "currency": "EUR"
+        },
+        "ms": 2,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "Suministros Nortesur S.L.",
+          "vendor_tax_id": "A90668968",
+          "invoice_number": "F-2026/0637",
+          "invoice_date": "2026-10-12",
+          "subtotal": 439.37,
+          "tax_amount": 92.27,
+          "total": 531.64,
+          "currency": "EUR"
+        },
+        "ms": 2348,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "Suministros Nortesur S.L.",
+          "vendor_tax_id": "A90668968",
+          "invoice_number": "F-2026/0637",
+          "invoice_date": "2026-10-12",
+          "subtotal": 439.37,
+          "tax_amount": 92.27,
+          "total": 531.64,
+          "currency": "EUR"
+        },
+        "ms": 2350,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "spain-2-scan.jpg",
+    "kind": "scan",
+    "template": "spain",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "Cafetería Peñaverde S.L.",
+          "vendor_tax_id": "55686986",
+          "invoice_number": "F-2026/0092",
+          "invoice_date": "2026-10-13",
+          "subtotal": 361.36,
+          "tax_amount": 75.89,
+          "total": 437.25,
+          "currency": "EUR"
+        },
+        "ms": 432,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": false,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "Cafetería Peñaverde S.L.",
+          "vendor_tax_id": "G55686986",
+          "invoice_number": "F-2026/0092",
+          "invoice_date": "2026-10-13",
+          "subtotal": 361.36,
+          "tax_amount": 75.89,
+          "total": 437.25,
+          "currency": "EUR"
+        },
+        "ms": 2299,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "Cafetería Peñaverde S.L.",
+          "vendor_tax_id": "G55686986",
+          "invoice_number": "F-2026/0092",
+          "invoice_date": "2026-10-13",
+          "subtotal": 361.36,
+          "tax_amount": 75.89,
+          "total": 437.25,
+          "currency": "EUR"
+        },
+        "ms": 2731,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "spain-2.pdf",
+    "kind": "pdf",
+    "template": "spain",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "Cafetería Peñaverde S.L.",
+          "vendor_tax_id": "G55686986",
+          "invoice_number": "F-2026/0092",
+          "invoice_date": "2026-10-13",
+          "subtotal": 361.36,
+          "tax_amount": 75.89,
+          "total": 437.25,
+          "currency": "EUR"
+        },
+        "ms": 2,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "Cafetería Peñaverde S.L.",
+          "vendor_tax_id": "G55686986",
+          "invoice_number": "F-2026/0092",
+          "invoice_date": "2026-10-13",
+          "subtotal": 361.36,
+          "tax_amount": 75.89,
+          "total": 437.25,
+          "currency": "EUR"
+        },
+        "ms": 1916,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "Cafetería Peñaverde S.L.",
+          "vendor_tax_id": "G55686986",
+          "invoice_number": "F-2026/0092",
+          "invoice_date": "2026-10-13",
+          "subtotal": 361.36,
+          "tax_amount": 75.89,
+          "total": 437.25,
+          "currency": "EUR"
+        },
+        "ms": 1918,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "spain-3-scan.jpg",
+    "kind": "scan",
+    "template": "spain",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "Electricidad Herrán S.A.",
+          "vendor_tax_id": "B85698815",
+          "invoice_number": null,
+          "invoice_date": "2026-09-03",
+          "subtotal": 198.18,
+          "tax_amount": 41.62,
+          "total": 239.8,
+          "currency": "EUR"
+        },
+        "ms": 306,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": false,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "Electricidad Herrán S.A.",
+          "vendor_tax_id": "B85698815",
+          "invoice_number": "F-2026/0949",
+          "invoice_date": "2026-09-03",
+          "subtotal": 198.18,
+          "tax_amount": 41.62,
+          "total": 239.8,
+          "currency": "EUR"
+        },
+        "ms": 2005,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "Electricidad Herrán S.A.",
+          "vendor_tax_id": "B85698815",
+          "invoice_number": "F-2026/0949",
+          "invoice_date": "2026-09-03",
+          "subtotal": 198.18,
+          "tax_amount": 41.62,
+          "total": 239.8,
+          "currency": "EUR"
+        },
+        "ms": 2311,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "spain-3.pdf",
+    "kind": "pdf",
+    "template": "spain",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "Electricidad Herrán S.A.",
+          "vendor_tax_id": "B85698815",
+          "invoice_number": "F-2026/0949",
+          "invoice_date": "2026-09-03",
+          "subtotal": 198.18,
+          "tax_amount": 41.62,
+          "total": 239.8,
+          "currency": "EUR"
+        },
+        "ms": 2,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "Electricidad Herrán S.A.",
+          "vendor_tax_id": "B85698815",
+          "invoice_number": "F-2026/0949",
+          "invoice_date": "2026-09-03",
+          "subtotal": 198.18,
+          "tax_amount": 41.62,
+          "total": 239.8,
+          "currency": "EUR"
+        },
+        "ms": 2209,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "Electricidad Herrán S.A.",
+          "vendor_tax_id": "B85698815",
+          "invoice_number": "F-2026/0949",
+          "invoice_date": "2026-09-03",
+          "subtotal": 198.18,
+          "tax_amount": 41.62,
+          "total": 239.8,
+          "currency": "EUR"
+        },
+        "ms": 2211,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "spain-4-scan.jpg",
+    "kind": "scan",
+    "template": "spain",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "Suministros Las Lomas S.A.",
+          "vendor_tax_id": "G83233523",
+          "invoice_number": "F-2026/0258",
+          "invoice_date": "2026-10-14",
+          "subtotal": 997.11,
+          "tax_amount": 209.39,
+          "total": 1206.5,
+          "currency": "EUR"
+        },
+        "ms": 343,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "Suministros Las Lomas S.A.",
+          "vendor_tax_id": "G83233523",
+          "invoice_number": "F-2026/0258",
+          "invoice_date": "2026-10-14",
+          "subtotal": 997.11,
+          "tax_amount": 209.39,
+          "total": 1206.5,
+          "currency": "EUR"
+        },
+        "ms": 2092,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "Suministros Las Lomas S.A.",
+          "vendor_tax_id": "G83233523",
+          "invoice_number": "F-2026/0258",
+          "invoice_date": "2026-10-14",
+          "subtotal": 997.11,
+          "tax_amount": 209.39,
+          "total": 1206.5,
+          "currency": "EUR"
+        },
+        "ms": 2435,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "spain-4.pdf",
+    "kind": "pdf",
+    "template": "spain",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "Suministros Las Lomas S.A.",
+          "vendor_tax_id": "G83233523",
+          "invoice_number": "F-2026/0258",
+          "invoice_date": "2026-10-14",
+          "subtotal": 997.11,
+          "tax_amount": 209.39,
+          "total": 1206.5,
+          "currency": "EUR"
+        },
+        "ms": 2,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "Suministros Las Lomas S.A.",
+          "vendor_tax_id": "G83233523",
+          "invoice_number": "F-2026/0258",
+          "invoice_date": "2026-10-14",
+          "subtotal": 997.11,
+          "tax_amount": 209.39,
+          "total": 1206.5,
+          "currency": "EUR"
+        },
+        "ms": 2149,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "Suministros Las Lomas S.A.",
+          "vendor_tax_id": "G83233523",
+          "invoice_number": "F-2026/0258",
+          "invoice_date": "2026-10-14",
+          "subtotal": 997.11,
+          "tax_amount": 209.39,
+          "total": 1206.5,
+          "currency": "EUR"
+        },
+        "ms": 2151,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "ticket-1-scan.jpg",
+    "kind": "scan",
+    "template": "ticket",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "Bazar Castellar S.L.",
+          "vendor_tax_id": "B96912096",
+          "invoice_number": "T220-55586",
+          "invoice_date": "2026-08-31",
+          "subtotal": 49.85,
+          "tax_amount": 4.99,
+          "total": 54.84,
+          "currency": "EUR"
+        },
+        "ms": 327,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "Bazar Castellar S.L.",
+          "vendor_tax_id": "B96912096",
+          "invoice_number": "T220-55586",
+          "invoice_date": "2026-08-31",
+          "subtotal": 49.85,
+          "tax_amount": 4.99,
+          "total": 54.84,
+          "currency": "EUR"
+        },
+        "ms": 1988,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "Bazar Castellar S.L.",
+          "vendor_tax_id": "B96912096",
+          "invoice_number": "T220-55586",
+          "invoice_date": "2026-08-31",
+          "subtotal": 49.85,
+          "tax_amount": 4.99,
+          "total": 54.84,
+          "currency": "EUR"
+        },
+        "ms": 2315,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "ticket-1.pdf",
+    "kind": "pdf",
+    "template": "ticket",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "Bazar Castellar S.L.",
+          "vendor_tax_id": "B96912096",
+          "invoice_number": "T220-55586",
+          "invoice_date": "2026-08-31",
+          "subtotal": 49.85,
+          "tax_amount": 4.99,
+          "total": 54.84,
+          "currency": "EUR"
+        },
+        "ms": 2,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "Bazar Castellar S.L.",
+          "vendor_tax_id": "B96912096",
+          "invoice_number": "T220-55586",
+          "invoice_date": "2026-08-31",
+          "subtotal": 49.85,
+          "tax_amount": 4.99,
+          "total": 54.84,
+          "currency": "EUR"
+        },
+        "ms": 2046,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "Bazar Castellar S.L.",
+          "vendor_tax_id": "B96912096",
+          "invoice_number": "T220-55586",
+          "invoice_date": "2026-08-31",
+          "subtotal": 49.85,
+          "tax_amount": 4.99,
+          "total": 54.84,
+          "currency": "EUR"
+        },
+        "ms": 2048,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "ticket-2-scan.jpg",
+    "kind": "scan",
+    "template": "ticket",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "Bazar Nortesur S.L.",
+          "vendor_tax_id": "B21079602",
+          "invoice_number": null,
+          "invoice_date": "2026-09-11",
+          "subtotal": 43.04,
+          "tax_amount": 4.3,
+          "total": 47.34,
+          "currency": "EUR"
+        },
+        "ms": 336,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": false,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "Bazar Nortesur S.L.",
+          "vendor_tax_id": "B21079602",
+          "invoice_number": "T170-21516",
+          "invoice_date": "2026-09-11",
+          "subtotal": 43.04,
+          "tax_amount": 4.3,
+          "total": 47.34,
+          "currency": "EUR"
+        },
+        "ms": 2022,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "Bazar Nortesur S.L.",
+          "vendor_tax_id": "B21079602",
+          "invoice_number": "T170-21516",
+          "invoice_date": "2026-09-11",
+          "subtotal": 43.04,
+          "tax_amount": 4.3,
+          "total": 47.34,
+          "currency": "EUR"
+        },
+        "ms": 2358,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "ticket-2.pdf",
+    "kind": "pdf",
+    "template": "ticket",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "Bazar Nortesur S.L.",
+          "vendor_tax_id": "B21079602",
+          "invoice_number": "T170-21516",
+          "invoice_date": "2026-09-11",
+          "subtotal": 43.04,
+          "tax_amount": 4.3,
+          "total": 47.34,
+          "currency": "EUR"
+        },
+        "ms": 2,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "Bazar Nortesur S.L.",
+          "vendor_tax_id": "B21079602",
+          "invoice_number": "T170-21516",
+          "invoice_date": "2026-09-11",
+          "subtotal": 43.04,
+          "tax_amount": 4.3,
+          "total": 47.34,
+          "currency": "EUR"
+        },
+        "ms": 1830,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "Bazar Nortesur S.L.",
+          "vendor_tax_id": "B21079602",
+          "invoice_number": "T170-21516",
+          "invoice_date": "2026-09-11",
+          "subtotal": 43.04,
+          "tax_amount": 4.3,
+          "total": 47.34,
+          "currency": "EUR"
+        },
+        "ms": 1832,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "ticket-3-scan.jpg",
+    "kind": "scan",
+    "template": "ticket",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "Panadería Nortesur S.L.",
+          "vendor_tax_id": "B98187901",
+          "invoice_number": "T977-74643",
+          "invoice_date": "2026-07-26",
+          "subtotal": 18.98,
+          "tax_amount": 1.9,
+          "total": 20.88,
+          "currency": "EUR"
+        },
+        "ms": 505,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "Panadería Nortesur S.L.",
+          "vendor_tax_id": "B98187901",
+          "invoice_number": "T977-74643",
+          "invoice_date": "2026-07-26",
+          "subtotal": 18.98,
+          "tax_amount": 1.9,
+          "total": 20.88,
+          "currency": "EUR"
+        },
+        "ms": 1771,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "Panadería Nortesur S.L.",
+          "vendor_tax_id": "B98187901",
+          "invoice_number": "T977-74643",
+          "invoice_date": "2026-07-26",
+          "subtotal": 18.98,
+          "tax_amount": 1.9,
+          "total": 20.88,
+          "currency": "EUR"
+        },
+        "ms": 2276,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "ticket-3.pdf",
+    "kind": "pdf",
+    "template": "ticket",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "Panadería Nortesur S.L.",
+          "vendor_tax_id": "B98187901",
+          "invoice_number": "T977-74643",
+          "invoice_date": "2026-07-26",
+          "subtotal": 18.98,
+          "tax_amount": 1.9,
+          "total": 20.88,
+          "currency": "EUR"
+        },
+        "ms": 2,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "Panadería Nortesur S.L.",
+          "vendor_tax_id": "B98187901",
+          "invoice_number": "T977-74643",
+          "invoice_date": "2026-07-26",
+          "subtotal": 18.98,
+          "tax_amount": 1.9,
+          "total": 20.88,
+          "currency": "EUR"
+        },
+        "ms": 1811,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "Panadería Nortesur S.L.",
+          "vendor_tax_id": "B98187901",
+          "invoice_number": "T977-74643",
+          "invoice_date": "2026-07-26",
+          "subtotal": 18.98,
+          "tax_amount": 1.9,
+          "total": 20.88,
+          "currency": "EUR"
+        },
+        "ms": 1813,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "ticket-4-scan.jpg",
+    "kind": "scan",
+    "template": "ticket",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "Panadería Herrán S.L.",
+          "vendor_tax_id": "B38571671",
+          "invoice_number": "T258-67890",
+          "invoice_date": "2026-10-18",
+          "subtotal": 36.76,
+          "tax_amount": 3.68,
+          "total": 40.44,
+          "currency": "EUR"
+        },
+        "ms": 301,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "Panadería Herrán S.L.",
+          "vendor_tax_id": "B38571671",
+          "invoice_number": "T258-67890",
+          "invoice_date": "2026-10-18",
+          "subtotal": 36.76,
+          "tax_amount": 3.68,
+          "total": 40.44,
+          "currency": "EUR"
+        },
+        "ms": 1821,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "Panadería Herrán S.L.",
+          "vendor_tax_id": "B38571671",
+          "invoice_number": "T258-67890",
+          "invoice_date": "2026-10-18",
+          "subtotal": 36.76,
+          "tax_amount": 3.68,
+          "total": 40.44,
+          "currency": "EUR"
+        },
+        "ms": 2122,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "ticket-4.pdf",
+    "kind": "pdf",
+    "template": "ticket",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "Panadería Herrán S.L.",
+          "vendor_tax_id": "B38571671",
+          "invoice_number": "T258-67890",
+          "invoice_date": "2026-10-18",
+          "subtotal": 36.76,
+          "tax_amount": 3.68,
+          "total": 40.44,
+          "currency": "EUR"
+        },
+        "ms": 2,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "Panadería Herrán S.L.",
+          "vendor_tax_id": "B38571671",
+          "invoice_number": "T258-67890",
+          "invoice_date": "2026-10-18",
+          "subtotal": 36.76,
+          "tax_amount": 3.68,
+          "total": 40.44,
+          "currency": "EUR"
+        },
+        "ms": 1842,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "Panadería Herrán S.L.",
+          "vendor_tax_id": "B38571671",
+          "invoice_number": "T258-67890",
+          "invoice_date": "2026-10-18",
+          "subtotal": 36.76,
+          "tax_amount": 3.68,
+          "total": 40.44,
+          "currency": "EUR"
+        },
+        "ms": 1844,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "uk-1-scan.jpg",
+    "kind": "scan",
+    "template": "uk",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "Riverside Services Ltd",
+          "vendor_tax_id": "GB725334646",
+          "invoice_number": "INV-50201",
+          "invoice_date": "2026-10-21",
+          "subtotal": 267.92,
+          "tax_amount": 53.58,
+          "total": 321.5,
+          "currency": "GBP"
+        },
+        "ms": 432,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "Riverside Services Ltd",
+          "vendor_tax_id": "GB725334646",
+          "invoice_number": "INV-50201",
+          "invoice_date": "2026-10-21",
+          "subtotal": 267.92,
+          "tax_amount": 53.58,
+          "total": 321.5,
+          "currency": "GBP"
+        },
+        "ms": 1759,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "Riverside Services Ltd",
+          "vendor_tax_id": "GB725334646",
+          "invoice_number": "INV-50201",
+          "invoice_date": "2026-10-21",
+          "subtotal": 267.92,
+          "tax_amount": 53.58,
+          "total": 321.5,
+          "currency": "GBP"
+        },
+        "ms": 2191,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "uk-1.pdf",
+    "kind": "pdf",
+    "template": "uk",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "Riverside Services Ltd",
+          "vendor_tax_id": "GB725334646",
+          "invoice_number": "INV-50201",
+          "invoice_date": "2026-10-21",
+          "subtotal": 267.92,
+          "tax_amount": 53.58,
+          "total": 321.5,
+          "currency": "GBP"
+        },
+        "ms": 2,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "Riverside Services Ltd",
+          "vendor_tax_id": "GB725334646",
+          "invoice_number": "INV-50201",
+          "invoice_date": "2026-10-21",
+          "subtotal": 267.92,
+          "tax_amount": 53.58,
+          "total": 321.5,
+          "currency": "GBP"
+        },
+        "ms": 1780,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "Riverside Services Ltd",
+          "vendor_tax_id": "GB725334646",
+          "invoice_number": "INV-50201",
+          "invoice_date": "2026-10-21",
+          "subtotal": 267.92,
+          "tax_amount": 53.58,
+          "total": 321.5,
+          "currency": "GBP"
+        },
+        "ms": 1782,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "uk-2-scan.jpg",
+    "kind": "scan",
+    "template": "uk",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "Northgate Supplies Ltd",
+          "vendor_tax_id": "GB886597408",
+          "invoice_number": "INV-61014",
+          "invoice_date": "2026-06-20",
+          "subtotal": 495.73,
+          "tax_amount": 99.15,
+          "total": 594.88,
+          "currency": "GBP"
+        },
+        "ms": 360,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "Northgate Supplies Ltd",
+          "vendor_tax_id": "GB886597408",
+          "invoice_number": "INV-61014",
+          "invoice_date": "2026-06-20",
+          "subtotal": 495.73,
+          "tax_amount": 99.15,
+          "total": 594.88,
+          "currency": "GBP"
+        },
+        "ms": 1772,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "Northgate Supplies Ltd",
+          "vendor_tax_id": "GB886597408",
+          "invoice_number": "INV-61014",
+          "invoice_date": "2026-06-20",
+          "subtotal": 495.73,
+          "tax_amount": 99.15,
+          "total": 594.88,
+          "currency": "GBP"
+        },
+        "ms": 2132,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "uk-2.pdf",
+    "kind": "pdf",
+    "template": "uk",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "Northgate Supplies Ltd",
+          "vendor_tax_id": "GB886597408",
+          "invoice_number": "INV-61014",
+          "invoice_date": "2026-06-20",
+          "subtotal": 495.73,
+          "tax_amount": 99.15,
+          "total": 594.88,
+          "currency": "GBP"
+        },
+        "ms": 2,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "Northgate Supplies Ltd",
+          "vendor_tax_id": "GB886597408",
+          "invoice_number": "INV-61014",
+          "invoice_date": "2026-06-20",
+          "subtotal": 495.73,
+          "tax_amount": 99.15,
+          "total": 594.88,
+          "currency": "GBP"
+        },
+        "ms": 1776,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "Northgate Supplies Ltd",
+          "vendor_tax_id": "GB886597408",
+          "invoice_number": "INV-61014",
+          "invoice_date": "2026-06-20",
+          "subtotal": 495.73,
+          "tax_amount": 99.15,
+          "total": 594.88,
+          "currency": "GBP"
+        },
+        "ms": 1778,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "uk-3-scan.jpg",
+    "kind": "scan",
+    "template": "uk",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "A ad, pa Doe he aes",
+          "vendor_tax_id": "GB481834999",
+          "invoice_number": "INV-80434",
+          "invoice_date": "2026-03-29",
+          "subtotal": null,
+          "tax_amount": 240.2,
+          "total": 241.2,
+          "currency": "GBP"
+        },
+        "ms": 546,
+        "hits": {
+          "vendor_name": false,
+          "vendor_tax_id": false,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": false,
+          "tax_amount": false,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "Brightwell Printing Ltd",
+          "vendor_tax_id": "GB481884999",
+          "invoice_number": "INV-80434",
+          "invoice_date": "2026-03-29",
+          "subtotal": 201.0,
+          "tax_amount": 40.2,
+          "total": 241.2,
+          "currency": "GBP"
+        },
+        "ms": 1792,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "Brightwell Printing Ltd",
+          "vendor_tax_id": "GB481884999",
+          "invoice_number": "INV-80434",
+          "invoice_date": "2026-03-29",
+          "subtotal": 201.0,
+          "tax_amount": 40.2,
+          "total": 241.2,
+          "currency": "GBP"
+        },
+        "ms": 2338,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "uk-3.pdf",
+    "kind": "pdf",
+    "template": "uk",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "Brightwell Printing Ltd",
+          "vendor_tax_id": "GB481884999",
+          "invoice_number": "INV-80434",
+          "invoice_date": "2026-03-29",
+          "subtotal": 201.0,
+          "tax_amount": 40.2,
+          "total": 241.2,
+          "currency": "GBP"
+        },
+        "ms": 2,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "Brightwell Printing Ltd",
+          "vendor_tax_id": "GB481884999",
+          "invoice_number": "INV-80434",
+          "invoice_date": "2026-03-29",
+          "subtotal": 201.0,
+          "tax_amount": 40.2,
+          "total": 241.2,
+          "currency": "GBP"
+        },
+        "ms": 1814,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "Brightwell Printing Ltd",
+          "vendor_tax_id": "GB481884999",
+          "invoice_number": "INV-80434",
+          "invoice_date": "2026-03-29",
+          "subtotal": 201.0,
+          "tax_amount": 40.2,
+          "total": 241.2,
+          "currency": "GBP"
+        },
+        "ms": 1816,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "uk-4-scan.jpg",
+    "kind": "scan",
+    "template": "uk",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": null,
+          "vendor_tax_id": "GB168290430",
+          "invoice_number": "INV-58234",
+          "invoice_date": "2026-06-04",
+          "subtotal": 182.32,
+          "tax_amount": 36.46,
+          "total": 218.78,
+          "currency": "GBP"
+        },
+        "ms": 383,
+        "hits": {
+          "vendor_name": false,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "Northgate Printing Ltd",
+          "vendor_tax_id": "GB168290430",
+          "invoice_number": "INV-58234",
+          "invoice_date": "2026-06-04",
+          "subtotal": 182.32,
+          "tax_amount": 36.46,
+          "total": 218.78,
+          "currency": "GBP"
+        },
+        "ms": 1720,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "Northgate Printing Ltd",
+          "vendor_tax_id": "GB168290430",
+          "invoice_number": "INV-58234",
+          "invoice_date": "2026-06-04",
+          "subtotal": 182.32,
+          "tax_amount": 36.46,
+          "total": 218.78,
+          "currency": "GBP"
+        },
+        "ms": 2103,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  },
+  {
+    "file": "uk-4.pdf",
+    "kind": "pdf",
+    "template": "uk",
+    "engines": {
+      "rules": {
+        "fields": {
+          "vendor_name": "Northgate Printing Ltd",
+          "vendor_tax_id": "GB168290430",
+          "invoice_number": "INV-58234",
+          "invoice_date": "2026-06-04",
+          "subtotal": 182.32,
+          "tax_amount": 36.46,
+          "total": 218.78,
+          "currency": "GBP"
+        },
+        "ms": 2,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "vision": {
+        "fields": {
+          "vendor_name": "Northgate Printing Ltd",
+          "vendor_tax_id": "GB168290430",
+          "invoice_number": "INV-58234",
+          "invoice_date": "2026-06-04",
+          "subtotal": 182.32,
+          "tax_amount": 36.46,
+          "total": 218.78,
+          "currency": "GBP"
+        },
+        "ms": 1657,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      },
+      "combined": {
+        "fields": {
+          "vendor_name": "Northgate Printing Ltd",
+          "vendor_tax_id": "GB168290430",
+          "invoice_number": "INV-58234",
+          "invoice_date": "2026-06-04",
+          "subtotal": 182.32,
+          "tax_amount": 36.46,
+          "total": 218.78,
+          "currency": "GBP"
+        },
+        "ms": 1659,
+        "hits": {
+          "vendor_name": true,
+          "vendor_tax_id": true,
+          "invoice_number": true,
+          "invoice_date": true,
+          "subtotal": true,
+          "tax_amount": true,
+          "total": true,
+          "currency": true
+        }
+      }
+    }
+  }
+]

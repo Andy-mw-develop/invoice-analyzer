@@ -27,6 +27,26 @@ export function formatRelative(iso: string, now = Date.now()): string {
   return ''
 }
 
+export function formatMoney(value: number | null | undefined, currency?: string | null): string {
+  if (value == null) return '—'
+  try {
+    return new Intl.NumberFormat('es', currency ? { style: 'currency', currency } : { minimumFractionDigits: 2 }).format(value)
+  } catch {
+    return new Intl.NumberFormat('es', { minimumFractionDigits: 2 }).format(value) // código de moneda desconocido
+  }
+}
+
+const dateOnly = new Intl.DateTimeFormat('es', { dateStyle: 'medium', timeZone: 'UTC' })
+
+export function formatDate(isoDate: string | null | undefined): string {
+  return isoDate ? dateOnly.format(new Date(`${isoDate}T00:00:00Z`)) : '—'
+}
+
+export function formatDuration(ms: number | undefined): string {
+  if (ms == null) return ''
+  return ms < 1000 ? `${ms} ms` : `${new Intl.NumberFormat('es', { maximumFractionDigits: 1 }).format(ms / 1000)} s`
+}
+
 const dateTime = new Intl.DateTimeFormat('es', { dateStyle: 'medium', timeStyle: 'short' })
 
 export function formatDateTime(iso: string): string {

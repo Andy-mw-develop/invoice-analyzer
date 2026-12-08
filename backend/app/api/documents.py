@@ -1,6 +1,7 @@
 import json
 import uuid
 from collections.abc import AsyncIterator
+from datetime import UTC, datetime
 from urllib.parse import quote
 
 import filetype
@@ -15,6 +16,7 @@ from app.auth import authenticate, get_current_user, require_admin
 from app.config import settings
 from app.db import SessionLocal, get_session
 from app.events import channel_for, publish_deleted, publish_document
+from app.extraction.fields import ReviewedFields
 from app.models import Document, DocumentStatus, User
 from app.schemas import DocumentOut
 from app.storage import delete_object, get_object, put_object
@@ -153,6 +155,42 @@ def get_document_file(
             "X-Content-Type-Options": "nosniff",
         },
     )
+
+
+@router.put("/{doc_id}/review", response_model=DocumentOut)
+def review_document(
+    doc_id: uuid.UUID,
+    fields: ReviewedFields,
+    user: User = Depends(get_current_user),
+    session: Session = Depends(get_session),
+) -> Document:
+    """Guarda los campos corregidos y confirmados por una persona."""
+    doc = _get_visible(session, doc_id, user)
+    if doc.status != DocumentStatus.completed:
+        raise HTTPException(409, "El documento aún no se ha procesado")
+    doc.data = fields.model_dump(mode="json")
+    doc.reviewed_at = datetime.now(UTC)
+    doc.reviewed_by_id = user.id
+    session.commit()
+    session.refresh(doc)
+    publish_document(doc)
+    return doc
+
+
+@router.post("/{doc_id}/reprocess", status_code=status.HTTP_202_ACCEPTED, response_model=DocumentOut)
+def reprocess_document(
+    doc_id: uuid.UUID, user: User = Depends(get_current_user), session: Session = Depends(get_session)
+) -> Document:
+    """Vuelve a extraer los datos (p. ej. tras activar el modelo de visión). Descarta la revisión."""
+    doc = _get_visible(session, doc_id, user)
+    if doc.status in (DocumentStatus.pending, DocumentStatus.processing):
+        raise HTTPException(409, "El documento ya se está procesando")
+    doc.status = DocumentStatus.pending
+    session.commit()
+    session.refresh(doc)
+    publish_document(doc)
+    process_document.delay(str(doc.id))
+    return doc
 
 
 @router.delete("/{doc_id}", status_code=status.HTTP_204_NO_CONTENT)

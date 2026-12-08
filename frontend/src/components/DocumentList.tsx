@@ -1,16 +1,17 @@
 import { FileX2, Inbox, Search } from 'lucide-react'
 import { useMemo, useState, type KeyboardEvent } from 'react'
-import type { Doc, Status } from '../api'
-import { formatBytes, formatRelative } from '../lib/format'
+import { stageOf, type Doc, type Stage } from '../api'
+import { formatBytes, formatMoney, formatRelative } from '../lib/format'
 import { FileIcon } from './FileIcon'
 import { StatusBadge } from './StatusBadge'
 
-type Filter = 'all' | 'active' | 'completed' | 'error'
+type Filter = 'all' | 'to_review' | 'reviewed' | 'active' | 'error'
 
-const FILTERS: { id: Filter; label: string; match: (s: Status) => boolean }[] = [
+const FILTERS: { id: Filter; label: string; match: (s: Stage) => boolean }[] = [
   { id: 'all', label: 'Todos', match: () => true },
+  { id: 'to_review', label: 'Por revisar', match: (s) => s === 'to_review' },
+  { id: 'reviewed', label: 'Revisados', match: (s) => s === 'reviewed' },
   { id: 'active', label: 'En curso', match: (s) => s === 'pending' || s === 'processing' },
-  { id: 'completed', label: 'Completados', match: (s) => s === 'completed' },
   { id: 'error', label: 'Errores', match: (s) => s === 'error' },
 ]
 
@@ -32,7 +33,12 @@ export function DocumentList({ docs, loading, selectedId, onSelect, now, showOwn
     const q = query.trim().toLowerCase()
     const match = FILTERS.find((f) => f.id === filter)!.match
     return docs.filter(
-      (d) => match(d.status) && (!q || d.filename.toLowerCase().includes(q) || (showOwner && d.owner.full_name.toLowerCase().includes(q))),
+      (d) =>
+        match(stageOf(d)) &&
+        (!q ||
+          d.filename.toLowerCase().includes(q) ||
+          d.data?.vendor_name?.toLowerCase().includes(q) ||
+          (showOwner && d.owner.full_name.toLowerCase().includes(q))),
     )
   }, [docs, query, filter, showOwner])
 
@@ -57,14 +63,14 @@ export function DocumentList({ docs, loading, selectedId, onSelect, now, showOwn
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder={showOwner ? 'Buscar por archivo o empleado…' : 'Buscar por nombre…'}
+            placeholder={showOwner ? 'Buscar por archivo, proveedor o empleado…' : 'Buscar por archivo o proveedor…'}
             aria-label="Buscar documentos"
             className="input py-2"
           />
         </div>
         <div className="flex gap-1 overflow-x-auto" role="tablist" aria-label="Filtrar por estado">
           {FILTERS.map((f) => {
-            const n = docs.filter((d) => f.match(d.status)).length
+            const n = docs.filter((d) => f.match(stageOf(d))).length
             const active = filter === f.id
             return (
               <button
@@ -118,10 +124,18 @@ export function DocumentList({ docs, loading, selectedId, onSelect, now, showOwn
                     <span className="block truncate text-sm font-medium">{d.filename}</span>
                     <span className="block text-xs text-slate-500">
                       {showOwner && <span className="font-medium text-slate-600">{d.owner.full_name} · </span>}
-                      {formatBytes(d.size_bytes)} · {formatRelative(d.created_at, now)}
+                      {d.data?.total != null ? (
+                        <>
+                          {d.data.vendor_name && <>{d.data.vendor_name} · </>}
+                          <span className="tabular-nums">{formatMoney(d.data.total, d.data.currency)}</span>
+                        </>
+                      ) : (
+                        formatBytes(d.size_bytes)
+                      )}{' '}
+                      · {formatRelative(d.created_at, now)}
                     </span>
                   </span>
-                  <StatusBadge status={d.status} />
+                  <StatusBadge doc={d} />
                 </button>
               </li>
             )

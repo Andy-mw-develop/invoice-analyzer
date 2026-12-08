@@ -27,6 +27,9 @@ class DocumentOut(BaseModel):
     error_message: str | None
     raw_text: str | None
     extracted: dict | None
+    data: dict | None
+    reviewed_at: datetime | None
+    reviewed_by: OwnerOut | None
     created_at: datetime
     updated_at: datetime
 

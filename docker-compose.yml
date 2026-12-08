@@ -6,6 +6,9 @@ x-backend-env: &backend-env
   S3_SECRET_KEY: devaccess
   S3_BUCKET: documents
   JWT_SECRET: ${JWT_SECRET:-dev-secret-cambiar-en-produccion}
+  # Modelo de visión opcional: Ollama corre en el host (aprovecha la GPU). Vacío = solo OCR + reglas.
+  OLLAMA_URL: ${OLLAMA_URL:-http://host.docker.internal:11434}
+  VISION_MODEL: ${VISION_MODEL:-}
 
 services:
   postgres:
@@ -42,10 +45,12 @@ services:
 
   api:
     build: ./backend
+    restart: unless-stopped
     environment: *backend-env
     ports: ["8000:8000"]
     # Aplica las migraciones pendientes y arranca la API
-    command: sh -c "alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload"
+    # --timeout-graceful-shutdown: las conexiones SSE no se cierran solas; sin límite, recargar o parar se queda colgado
+    command: sh -c "alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload --timeout-graceful-shutdown 3"
     volumes: ["./backend/app:/app/app", "./backend/migrations:/app/migrations"]
     depends_on:
       postgres: { condition: service_healthy }
@@ -55,8 +60,11 @@ services:
   worker:
     build: ./backend
     environment: *backend-env
-    command: celery -A app.celery_app worker --loglevel=info --concurrency=2
+    # watchfiles reinicia el worker al cambiar el código (Celery no se recarga solo)
+    command: watchfiles --filter python "celery -A app.celery_app worker --loglevel=info --concurrency=2" app
+    restart: unless-stopped
     volumes: ["./backend/app:/app/app"]
+    extra_hosts: ["host.docker.internal:host-gateway"]  # en Linux; Docker Desktop ya lo trae
     depends_on:
       api: { condition: service_started }
 

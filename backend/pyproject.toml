@@ -9,11 +9,14 @@ dependencies = [
     "email-validator>=2.4.0",
     "fastapi>=0.165.2",
     "filetype>=1.2.0",
+    "httpx>=0.29.0",
+    "pillow>=13.0.0",
     "psycopg[binary]>=3.3.9",
     "pwdlib[argon2]>=0.4.2",
     "pydantic-settings>=2.16.4",
     "pyjwt>=2.15.1",
     "pymupdf>=2.2",
+    "pytesseract>=0.3.13",
     "python-multipart>=0.0.34",
     "sqlalchemy>=2",
     "uvicorn[standard]>=0.56.0",
@@ -21,6 +24,9 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "httpx>=0.29.0",
     "pytest>=9.2.0",
 ]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

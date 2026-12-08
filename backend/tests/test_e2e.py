@@ -61,7 +61,8 @@ def upload(client: httpx.Client, text: str = "factura") -> dict:
     return res.json()
 
 
-def wait_for_status(client: httpx.Client, doc_id: str, status: str, timeout: float = 20) -> dict:
+# Con el modelo de visión activado cada factura tarda varios segundos más
+def wait_for_status(client: httpx.Client, doc_id: str, status: str, timeout: float = 180) -> dict:
     deadline = time.time() + timeout
     while time.time() < deadline:
         doc = client.get(f"/api/documents/{doc_id}").json()
@@ -251,6 +252,78 @@ def test_only_admin_can_delete_documents(admin, new_employee):
     assert employee.get(f"/api/documents/{doc_id}").status_code == 404
 
 
+# --- Extracción y revisión --------------------------------------------------------
+
+INVOICE_TEXT = """Papeleria Montes S.L.
+CIF: B12345678
+FACTURA N. F-2026/0153
+Fecha de emision: 03/12/2026
+Base imponible: 100,00 EUR
+IVA 21%: 21,00 EUR
+TOTAL: 121,00 EUR"""
+
+FIELDS = {
+    "vendor_name": "Papelería Montes S.L.",
+    "vendor_tax_id": "B12345678",
+    "invoice_number": "F-2026/0153",
+    "invoice_date": "2026-12-03",
+    "subtotal": 100.0,
+    "tax_amount": 21.0,
+    "total": 121.0,
+    "currency": "EUR",
+}
+
+
+def test_extracts_invoice_fields(new_employee):
+    client, _ = new_employee()
+    doc = wait_for_status(client, upload(client, INVOICE_TEXT)["id"], "completed")
+
+    assert doc["data"]["total"] == 121.0
+    assert doc["data"]["invoice_date"] == "2026-12-03"
+    assert doc["extracted"]["engine"] in ("rules", "vision")
+    assert doc["extracted"]["engines"]["rules"]["fields"]["total"] == 121.0
+    assert doc["extracted"]["checks"]["totals_match"] is True
+    assert doc["reviewed_at"] is None
+
+
+def test_review_saves_corrected_fields(new_employee):
+    alice, alice_user = new_employee("Alice")
+    bob, _ = new_employee()
+    doc_id = wait_for_status(alice, upload(alice, INVOICE_TEXT)["id"], "completed")["id"]
+
+    assert bob.put(f"/api/documents/{doc_id}/review", json=FIELDS).status_code == 404  # no es suyo
+
+    res = alice.put(f"/api/documents/{doc_id}/review", json=FIELDS | {"total": "121,00"})
+    assert res.status_code == 200, res.text
+    doc = res.json()
+    assert doc["data"] == FIELDS  # el importe "121,00" se normaliza a 121.0
+    assert doc["reviewed_by"] == {"id": alice_user["id"], "full_name": "Alice"}
+    assert doc["reviewed_at"] is not None
+    # El informe de la máquina no se toca (sirve para medir la precisión real):
+    # sigue diciendo lo que ponía el PDF, sin la tilde que añadió la persona
+    assert doc["extracted"]["engines"]["rules"]["fields"]["vendor_name"] == "Papeleria Montes S.L."
+
+
+def test_review_rejects_invalid_values(new_employee):
+    client, _ = new_employee()
+    doc_id = wait_for_status(client, upload(client, INVOICE_TEXT)["id"], "completed")["id"]
+    assert client.put(f"/api/documents/{doc_id}/review", json=FIELDS | {"invoice_date": "no es una fecha"}).status_code == 422
+    assert client.put(f"/api/documents/{doc_id}/review", json=FIELDS | {"total": "mucho"}).status_code == 422
+    # Vacío sí es válido: el campo no aparece en la factura
+    assert client.put(f"/api/documents/{doc_id}/review", json=FIELDS | {"total": "", "invoice_date": None}).status_code == 200
+
+
+def test_reprocess_discards_review(admin, new_employee):
+    employee, _ = new_employee()
+    doc_id = wait_for_status(employee, upload(employee, INVOICE_TEXT)["id"], "completed")["id"]
+    employee.put(f"/api/documents/{doc_id}/review", json=FIELDS)
+
+    assert admin.post(f"/api/documents/{doc_id}/reprocess").status_code == 202
+    doc = wait_for_status(employee, doc_id, "completed")
+    assert doc["reviewed_at"] is None
+    assert doc["data"]["total"] == 121.0
+
+
 # --- Tiempo real (SSE) ------------------------------------------------------------
 
 
@@ -281,7 +354,7 @@ def test_sse_streams_status_changes(new_employee):
     thread = listen(client, events, threading.Event(), lambda n, d: n == "document" and d["status"] == "completed")
 
     upload(client)
-    thread.join(20)
+    thread.join(180)
 
     assert events[0] == ("snapshot", [])
     assert [d["status"] for n, d in events if n == "document"] == ["pending", "processing", "completed"]
@@ -295,7 +368,7 @@ def test_sse_admin_receives_employee_uploads_and_deletions(admin, new_employee):
     doc_id = upload(employee)["id"]
     wait_for_status(employee, doc_id, "completed")
     admin.delete(f"/api/documents/{doc_id}")
-    thread.join(20)
+    thread.join(30)
 
     mine = [(n, d) for n, d in events[1:] if d["id"] == doc_id]
     assert [n for n, _ in mine][-1] == "deleted"

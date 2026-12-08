@@ -1,5 +1,10 @@
 FROM python:3.12-slim
 
+# Motor OCR (Tesseract) con los idiomas español e inglés
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-spa tesseract-ocr-eng \
+    && rm -rf /var/lib/apt/lists/*
+
 COPY --from=ghcr.io/astral-sh/uv:0.13 /uv /bin/uv
 
 WORKDIR /app
@@ -14,4 +19,4 @@ COPY migrations ./migrations
 COPY app ./app
 ENV PATH="/app/.venv/bin:$PATH"
 
-CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--timeout-graceful-shutdown", "5"]

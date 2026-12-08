@@ -1,5 +1,32 @@
 export type Status = 'pending' | 'processing' | 'completed' | 'error'
 
+export interface InvoiceFields {
+  vendor_name: string | null
+  vendor_tax_id: string | null
+  invoice_number: string | null
+  invoice_date: string | null // YYYY-MM-DD
+  subtotal: number | null
+  tax_amount: number | null
+  total: number | null
+  currency: string | null
+}
+
+export type Engine = 'rules' | 'vision'
+
+export interface EngineReport {
+  fields?: InvoiceFields
+  ms?: number
+  model?: string
+  text_method?: 'pdf-text' | 'ocr'
+  error?: string
+}
+
+export interface ExtractionReport {
+  engine: Engine
+  engines: Partial<Record<Engine, EngineReport>>
+  checks: { totals_match: boolean | null }
+}
+
 export interface Doc {
   id: string
   owner: { id: string; full_name: string }
@@ -9,8 +36,20 @@ export interface Doc {
   status: Status
   error_message: string | null
   raw_text: string | null
+  extracted: ExtractionReport | null
+  data: Partial<InvoiceFields> | null
+  reviewed_at: string | null
+  reviewed_by: { id: string; full_name: string } | null
   created_at: string
   updated_at: string
+}
+
+/** Estado de cara al usuario: el de procesamiento y, al terminar, el de revisión. */
+export type Stage = 'pending' | 'processing' | 'error' | 'to_review' | 'reviewed'
+
+export function stageOf(doc: Doc): Stage {
+  if (doc.status !== 'completed') return doc.status
+  return doc.reviewed_at ? 'reviewed' : 'to_review'
 }
 
 export type Role = 'admin' | 'employee'
@@ -50,7 +89,8 @@ function errorMessage(detail: unknown, fallback: string): string {
     if (field === 'password' || field === 'new_password') return 'La contraseña debe tener al menos 8 caracteres'
     if (field === 'email') return 'Email no válido'
     if (field === 'full_name') return 'El nombre es obligatorio'
-    return detail[0].msg
+    const msg = String(detail[0].msg).replace(/^Value error, /, '')
+    return msg.charAt(0).toUpperCase() + msg.slice(1)
   }
   return fallback
 }
@@ -83,6 +123,8 @@ export const api = {
   upload: uploadWithProgress,
   fileUrl: (id: string) => `/api/documents/${id}/file`,
   deleteDocument: (id: string) => request<void>(`/api/documents/${id}`, { method: 'DELETE' }),
+  review: (id: string, fields: InvoiceFields) => request<Doc>(`/api/documents/${id}/review`, json(fields, 'PUT')),
+  reprocess: (id: string) => request<Doc>(`/api/documents/${id}/reprocess`, { method: 'POST' }),
 
   // Usuarios (solo administrador)
   users: () => request<User[]>('/api/users'),
