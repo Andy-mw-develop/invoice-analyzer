@@ -25,3 +25,7 @@ def put_object(key: str, data: bytes, content_type: str) -> None:
 
 def get_object(key: str) -> bytes:
     return _s3.get_object(Bucket=settings.s3_bucket, Key=key)["Body"].read()
+
+
+def delete_object(key: str) -> None:
+    _s3.delete_object(Bucket=settings.s3_bucket, Key=key)

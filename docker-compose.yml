@@ -5,6 +5,7 @@ x-backend-env: &backend-env
   S3_ACCESS_KEY: devaccess
   S3_SECRET_KEY: devaccess
   S3_BUCKET: documents
+  JWT_SECRET: ${JWT_SECRET:-dev-secret-cambiar-en-produccion}
 
 services:
   postgres:
@@ -13,7 +14,7 @@ services:
       POSTGRES_USER: facturas
       POSTGRES_PASSWORD: facturas
       POSTGRES_DB: facturas
-    ports: ["5432:5432"]
+    ports: ["5433:5432"]  # 5433 en el host para no chocar con un Postgres local
     volumes: [pgdata:/var/lib/postgresql/data]
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U facturas"]
@@ -43,8 +44,9 @@ services:
     build: ./backend
     environment: *backend-env
     ports: ["8000:8000"]
-    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
-    volumes: ["./backend/app:/app/app"]
+    # Aplica las migraciones pendientes y arranca la API
+    command: sh -c "alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload"
+    volumes: ["./backend/app:/app/app", "./backend/migrations:/app/migrations"]
     depends_on:
       postgres: { condition: service_healthy }
       redis: { condition: service_healthy }
