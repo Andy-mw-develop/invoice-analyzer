@@ -1,5 +1,8 @@
 # Analizador de facturas
 
+[![CI](https://github.com/Andy-mw-develop/invoice-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/Andy-mw-develop/invoice-analyzer/actions/workflows/ci.yml)
+[![Licencia MIT](https://img.shields.io/badge/licencia-MIT-blue.svg)](LICENSE)
+
 Sube PDFs o fotos de facturas; un worker en segundo plano extrae los datos y el panel se actualiza en vivo.
 
 ![Panel de documentos del administrador](docs/screenshots/2-documentos.png)
@@ -157,6 +160,8 @@ cd frontend; npm install; npm run dev
 
 - **Unitarios** del extractor por reglas (importes, fechas, facturas españolas y colombianas): no necesitan Docker.
 - **De integración** contra el stack levantado: login, permisos por rol, gestión de usuarios, aislamiento entre empleados, validación de archivos, extracción, revisión, reprocesado y el stream SSE. Al terminar borran los usuarios que crearon.
+
+GitHub Actions ejecuta en cada push el lint y la build del frontend, levanta el stack con Docker Compose y pasa todos los tests. En CI no hay GPU, así que la extracción usa OCR + reglas; con `REQUIRE_API=1` los tests de integración fallan en vez de saltarse si la API no arranca.
 
 ```powershell
 cd backend; uv run pytest

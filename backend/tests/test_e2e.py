@@ -32,6 +32,10 @@ def _api_available() -> bool:
         return False
 
 
+# En CI (REQUIRE_API=1) una API caída debe fallar, no saltarse en silencio
+if os.environ.get("REQUIRE_API") and not _api_available():
+    raise RuntimeError(f"La API no responde en {API}")
+
 pytestmark = pytest.mark.skipif(not _api_available(), reason=f"La API no responde en {API}")
 
 
