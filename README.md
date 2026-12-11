@@ -2,6 +2,31 @@
 
 Sube PDFs o fotos de facturas; un worker en segundo plano extrae los datos y el panel se actualiza en vivo.
 
+![Panel de documentos del administrador](docs/screenshots/2-documentos.png)
+
+**Revisión:** el original a la izquierda y los campos leídos a la derecha, con la comprobación de que base + impuestos = total. `Ctrl + Enter` confirma y pasa a la siguiente.
+
+![Pantalla de revisión](docs/screenshots/3-revision.png)
+
+<table>
+  <tr>
+    <td width="62%"><img src="docs/screenshots/4-usuarios.png" alt="Gestión de usuarios"></td>
+    <td><img src="docs/screenshots/5-movil-empleado.png" alt="Vista del empleado en el móvil"></td>
+  </tr>
+  <tr>
+    <td align="center">Gestión de usuarios (solo administración)</td>
+    <td align="center">Vista del empleado en el móvil</td>
+  </tr>
+</table>
+
+<details>
+<summary>Pantalla de inicio de sesión</summary>
+
+![Inicio de sesión](docs/screenshots/1-login.png)
+</details>
+
+> Las facturas de las capturas son ficticias, generadas por `backend/eval/generate.py`.
+
 ## Arquitectura
 
 ```
@@ -150,3 +175,7 @@ cd ..; docker compose run --rm -v ./backend/eval:/app/eval worker python -m eval
 - [x] Fase 2: login con JWT, roles administrador/empleado y gestión de usuarios, actualización en vivo con SSE, vista previa del original, migraciones con Alembic, tests de integración
 - [x] Fase 3: OCR y modelo de visión local, extracción de campos, pantalla de revisión y evaluación de precisión
 - [ ] Fase 4: categorías, dashboard y exportación a CSV/Excel
+
+## Licencia
+
+[MIT](LICENSE)

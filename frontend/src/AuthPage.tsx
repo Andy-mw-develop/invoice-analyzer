@@ -6,7 +6,7 @@ import { Logo } from './components/Logo'
 
 const FEATURES = [
   { Icon: Zap, title: 'Procesamiento en segundo plano', text: 'Sube decenas de archivos sin esperar: cada uno se procesa en una cola.' },
-  { Icon: FileSearch, title: 'Extracción automática', text: 'Lee el texto de los PDFs y lo deja listo para revisar.' },
+  { Icon: FileSearch, title: 'Extracción automática', text: 'Lee PDFs y fotos con OCR e IA local, y lo deja listo para revisar.' },
   { Icon: ShieldCheck, title: 'Acceso controlado', text: 'Cada empleado ve solo sus documentos; la administración, todos.' },
 ]
 
@@ -69,7 +69,7 @@ export function AuthPage({ onAuthenticated }: { onAuthenticated: (user: User) =>
           </ul>
         </div>
 
-        <p className="relative text-sm text-indigo-300/70">FastAPI · Celery · Redis · PostgreSQL · React</p>
+        <p className="relative text-sm text-indigo-300/70">FastAPI · Celery · Redis · PostgreSQL · Ollama · React</p>
       </aside>
 
       {/* Formulario */}

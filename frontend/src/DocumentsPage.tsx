@@ -93,7 +93,7 @@ export function DocumentsPage({ user, docs, connection, notify, onUnauthorized }
 
       <StatsRow docs={docs} loading={connection === 'connecting'} />
 
-      <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
+      <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
         <section className="space-y-4" aria-label="Lista de documentos">
           <UploadZone uploads={uploads} onFiles={uploadFiles} />
           <DocumentList
